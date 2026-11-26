@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="OpenGL_GLTF_Bezier2.vcxproj" Id="23326bc0-818a-4b56-9c29-a013ff554e75" />
+</Solution>

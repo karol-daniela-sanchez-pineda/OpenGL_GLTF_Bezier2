@@ -1,0 +1,17 @@
+.vs/
+.vscode/
+x64/
+x86/
+Debug/
+Release/
+build/
+*.obj
+*.ilk
+*.pdb
+*.exe
+*.tlog
+*.lastbuildstate
+*.ipch
+*.aps
+*.user
+*.suo
